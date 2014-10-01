@@ -1,4 +1,4 @@
-### Welcome to the TD-Graph wiki
+### Welcome to the Graph Editor wiki
 
 The following tutorials are available:
 
