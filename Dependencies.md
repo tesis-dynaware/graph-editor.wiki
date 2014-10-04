@@ -33,5 +33,5 @@ If you do not use Maven or Gradle, you can download the [demo](https://github.co
 Using Eclipse for example, this is done via
 
 ```
-Project -> Properties -> Java Build Path -> Libraries -> Add External Jars
+Project Properties -> Java Build Path -> Libraries -> Add External Jars
 ```
