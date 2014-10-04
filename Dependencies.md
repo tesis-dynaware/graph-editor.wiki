@@ -28,4 +28,10 @@ dependencies {
 
 ### Adding manually
 
-If you do not use Maven or Gradle, you can download the [demo](https://github.com/tesis-dynaware/graph-editor/releases) and add the entire contents of the __libs__ directory to your classpath.
+If you do not use Maven or Gradle, you can download the [demo](https://github.com/tesis-dynaware/graph-editor/releases) and manually add the entire contents of the __libs__ directory to your classpath.
+
+Using Eclipse for example, this is done via
+
+```
+Project -> Properties -> Java Build Path -> Libraries -> Add External Jars
+```
