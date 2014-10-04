@@ -1,4 +1,4 @@
-This tutorial covers how to get the graph editor jars and their dependencies on your classpath.
+This tutorial covers how to get the graph editor jars and their dependencies.
 
 ### Build tools
 
