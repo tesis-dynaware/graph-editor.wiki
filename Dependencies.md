@@ -25,3 +25,7 @@ dependencies {
     compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.0.0'
 }
 ```
+
+### Adding manually
+
+If you do not use Maven or Gradle, you can download the [demo](https://github.com/tesis-dynaware/graph-editor/releases) and add the entire contents of the __libs__ directory to your classpath.
