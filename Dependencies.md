@@ -25,5 +25,3 @@ dependencies {
     compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.0.0'
 }
 ```
-
-### Adding dependencies manually
