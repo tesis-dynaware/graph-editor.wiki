@@ -26,6 +26,6 @@ dependencies {
 }
 ```
 
-### Adding manually
+### The old-fashioned way
 
 If you do not use Maven or Gradle, you can download the [demo](https://github.com/tesis-dynaware/graph-editor/releases) and manually add the entire contents of the __libs__ directory to your classpath.
