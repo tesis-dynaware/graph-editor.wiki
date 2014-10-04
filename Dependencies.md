@@ -1,10 +1,6 @@
 This tutorial covers how to add the graph editor jars to your project.
 
-### Build tools
-
-The easiest way to do this is using a build tool, such as [Maven](http://maven.apache.org/) or [Gradle](http://www.gradle.org/). The graph editor jars will then be downloaded and linked to your project automatically.
-
-#### Maven
+### Maven
 
 Add the following dependency to your pom.xml file:
 
@@ -16,7 +12,7 @@ Add the following dependency to your pom.xml file:
 </dependency>
 ```
 
-#### Gradle
+### Gradle
 
 Add the following lines to your build.gradle file:
 
@@ -29,3 +25,5 @@ dependencies {
     compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.0.0'
 }
 ```
+
+### Adding dependencies manually
