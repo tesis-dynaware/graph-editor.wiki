@@ -1,4 +1,4 @@
-This tutorial covers how to add the graph editor jars to your project.
+The easiest way to add the graph editor jars to your project is via a build tool such as Maven or Gradle.
 
 ### Maven
 
