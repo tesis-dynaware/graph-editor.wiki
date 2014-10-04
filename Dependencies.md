@@ -2,7 +2,7 @@ This tutorial covers how to get the graph editor jars and their dependencies.
 
 ### Build tools
 
-The easiest way to do this is using a build tool, such as Maven or Gradle. The graph editor jars will then be downloaded and linked to your project automatically.
+The easiest way to do this is using a build tool, such as [Maven](http://maven.apache.org/) or [Gradle](http://www.gradle.org/). The graph editor jars will then be downloaded and linked to your project automatically.
 
 #### Maven
 
