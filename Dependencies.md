@@ -16,7 +16,7 @@ dependencies {
 }
 ```
 
-A full example build.gradle file:
+For example, here is a complete build.gradle file:
 
 ```
 apply plugin: 'java'
