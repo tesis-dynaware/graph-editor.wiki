@@ -8,7 +8,7 @@ The easiest way to do this is using a build tool, such as [Maven](http://maven.a
 
 #### Gradle
 
-Add the following dependency:
+Add the following dependency to your build.gradle file:
 
 ```
 dependencies {
