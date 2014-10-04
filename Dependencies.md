@@ -18,9 +18,13 @@ Add the following dependency to your pom.xml file:
 
 #### Gradle
 
-Add the following dependency to your build.gradle file:
+Add the following lines to your build.gradle file:
 
 ```
+repositories {
+    mavenCentral()
+}
+
 dependencies {
     compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.0.0'
 }
