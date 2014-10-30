@@ -8,6 +8,6 @@ The following tutorials are available:
 
 Contributing:
 
-1. [Steps for Contributing](4. Steps for Contributing)
+4. [Steps for Contributing](4. Steps for Contributing)
 
 
