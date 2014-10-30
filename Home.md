@@ -8,6 +8,6 @@ The following tutorials are available:
 
 Contributing:
 
-_We are still clarifying our process for accepting contributions and pull-requests. Stay tuned._
+1. [Steps for Contributing](4. Steps for Contributing)
 
 
