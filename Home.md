@@ -5,7 +5,7 @@ The following tutorials are available:
 1. [Getting Started](1. Getting Started)
 2. [Feature Overview](2. Feature Overview)
 3. [Adding Custom Skins](3. Adding Custom Skins)
-4. [Connecting to a Domain Model](4. Connecting to a Domain Model) 
+4. [Connecting to Domain Models](4. Connecting to Domain Models) 
 
 Contributing:
 
