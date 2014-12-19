@@ -1,9 +1,14 @@
-### Welcome to the TD-Graph wiki
+### Welcome to the Graph Editor wiki
 
 The following tutorials are available:
 
 1. [Getting Started](1. Getting Started)
 2. [Feature Overview](2. Feature Overview)
 3. [Adding Custom Skins](3. Adding Custom Skins)
+4. [Connecting to Domain Models](4. Connecting to Domain Models) 
+
+Contributing:
+
+1. [Steps for Contributing](5. Steps for Contributing)
 
 
