@@ -8,7 +8,7 @@ Add the following dependency to your pom.xml file:
 <dependency>
     <groupId>de.tesis.dynaware</groupId>
     <artifactId>de.tesis.dynaware.grapheditor.core</artifactId>
-    <version>1.1.3</version>
+    <version>1.1.4</version>
 </dependency>
 ```
 
@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.1.3'
+    compile 'de.tesis.dynaware:de.tesis.dynaware.grapheditor.core:1.1.4'
 }
 ```
 
