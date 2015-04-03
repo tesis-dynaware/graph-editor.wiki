@@ -1,6 +1,6 @@
 ### Welcome to the Graph Editor wiki
 
-![](images/screenshot-tree.png)
+![](https://raw.githubusercontent.com/wiki/tesis-dynaware/graph-editor/images/screenshot-tree.png)
 
 The following tutorials are available:
 
