@@ -1,6 +1,6 @@
 ### Welcome to the Graph Editor wiki
 
-![A screenshot of some custom skins](images/screenshot-tree.png)
+![A screenshot of some custom skins](images/elements.png)
 
 The following tutorials are available:
 
